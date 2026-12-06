@@ -1,0 +1,11 @@
+{
+  "name": "hola-mundo-devops",
+  "version": "1.0.0",
+  "description": "Aplicación web Hola Mundo en Node.js para la práctica de Entrega Continua con Docker y Docker Hub",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Adrixn23",
+  "license": "MIT"
+}
